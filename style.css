@@ -199,4 +199,122 @@ body {
 body.dark-mode .card {
     background-color: rgb(36, 38, 40);
     color: rgb(240, 240, 240);
+}* {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    font-size: 16px;
+}
+
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin: 0 auto;
+}
+
+button, input, .nav-list a {
+    min-height: 44px;
+    min-width: 44px;
+    font-size: 16px;
+}
+
+.travel-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.travel-form input {
+    flex: 1 1 220px;
+    padding: 10px 14px;
+}
+
+.travel-form button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.burger-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    font-size: 24px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .burger-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .nav-list a {
+        display: flex;
+        align-items: center;
+        padding: 10px 0;
+    }
+
+    .cards-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .travel-form {
+        flex-direction: column;
+    }
+
+    .travel-form input,
+    .travel-form button,
+    #theme-btn {
+        width: 100%;
+    }
 }

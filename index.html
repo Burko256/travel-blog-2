@@ -8,22 +8,20 @@
 </head>
 <body>
 
-  
-    <header class="header">
-        <div class="container header-container">
-            <a href="#" class="logo">TravelNotes ✈️</a>
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="#countries">Країни</a></li>
-                    <li><a href="#about">Про блог</a></li>
-                    <li><a href="#contacts">Контакти</a></li>
-                    </ul>
+<header class="header">
+    <div class="container header-container">
+        <a href="#" class="logo">TravelNotes ✈️</a>
+        <button id="burger-btn" class="burger-btn" aria-label="Відкрити меню">☰</button>
+        <nav class="nav" id="main-nav">
+            <ul class="nav-list">
+                <li><a href="#countries">Країни</a></li>
+                <li><a href="#about">Про блог</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
             <button id="theme-btn">🌙 Змінити тему</button>
-                
-            </nav>
-        </div>
-
-    </header>
+        </nav>
+    </div>
+</header>
 
 
     <section class="hero">
@@ -118,4 +116,9 @@
     </footer>
 <script src="script.js"></script>
 </body>
+<form id="add-card-form" class="travel-form">
+    <input type="text" id="country-name" aria-label="Назва країни" placeholder="Назва країни (напр. Японія)" required>
+    <input type="text" id="country-note" aria-label="Коротка нотатка" placeholder="Коротка нотатка" required>
+    <button type="submit">Додати картку</button>
+</form>
 </html>
