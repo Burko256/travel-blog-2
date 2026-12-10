@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог мандрівника — Подорожі світом</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">TravelNotes ✈️</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#countries">Країни</a></li>
+                    <li><a href="#about">Про блог</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                    </ul>
+            <button id="theme-btn">🌙 Змінити тему</button>
+                
+            </nav>
+        </div>
+
+    </header>
+
+
+    <section class="hero">
+        <div class="container">
+            <h1>Відкривай світ разом зі мною</h1>
+            <p>Особисті нотатки, маршрути та враження з найцікавіших куточків планети.</p>
+        </div>
+    </section>
+
+    
+    <main class="container" id="countries">
+        <h2 class="section-title">Мої подорожі</h2>
+        
+       <form id="add-card-form" style="margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+        <input type="text" id="country-name" placeholder="Назва країни (напр. Японія)" required>
+        <input type="text" id="country-note" placeholder="Коротка нотатка" required>
+        <button type="submit">Додати картку</button>
+    </form>
+
+    <div class="cards-grid" id="cards-list">
+            
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Італія, узбережжя Чінкве-Терре">
+                <div class="card-content">
+                    <span class="card-tag">Європа • Весна 2026</span>
+                    <h3>Італія: Чінкве-Терре</h3>
+                    <p>П'ять різнокольорових містечок на скелях Лігурійського узбережжя. Неймовірна паста, морський бриз та вузькі вулички.</p>
+                </div>
+            </article>
+
+           
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Японія, Кіото">
+                <div class="card-content">
+                    <span class="card-tag">Азія • Осінь 2025</span>
+                    <h3>Японія: Стародавній Кіото</h3>
+                    <p>Тиша бамбукових гаїв Арасіяма, традиційні чайні церемонії та червоні ворота Фусімі Інарі на світанку.</p>
+                </div>
+            </article>
+
+           
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1504829857797-ddff29c27927?auto=format&fit=crop&w=800&q=80" alt="Ісландія, водоспад">
+                <div class="card-content">
+                    <span class="card-tag">Північна Європа • Літо 2025</span>
+                    <h3>Ісландія: Край льоду та вогню</h3>
+                    <p>Потужні водоспади, чорні вулканічні пляжі Віка та поїздка кільцевою дорогою серед суворої північної природи.</p>
+                </div>
+            </article>
+
+           
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=800&q=80" alt="Карпати, Україна">
+                <div class="card-content">
+                    <span class="card-tag">Україна • Літо 2026</span>
+                    <h3>Україна: Українські Карпати</h3>
+                    <p>Сходження на Чорногірський хребет, ночівля в наметах біля високогірних озер та світанок над хмарами.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=800&q=80" alt="Перу, Мачу-Пікчу">
+                <div class="card-content">
+                    <span class="card-tag">Південна Америка • Зима 2025</span>
+                    <h3>Перу: Мачу-Пікчу</h3>
+                    <p>Загублене місто інків високо в Андах. Кілька днів трекінгу гірськими стежками заради цього неймовірного краєвиду.</p>
+                </div>
+            </article>
+ <article class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Португалія, океан">
+                <div class="card-content">
+                    <span class="card-tag">Європа • Осінь 2026</span>
+                    <h3>Португалія: Мис Рока</h3>
+                    <p>Найзахідніша точка континентальної Європи, де суша закінчується і починається безкрайній Атлантичний океан.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+   
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Про цей блог</h2>
+            <p>Привіт! Я створив цей проєкт, щоб ділитися перевіреними маршрутами, порадами щодо бюджетних подорожей та атмосферними фотографіями з різних країн світу.</p>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <p>© 2026 TravelNotes — Блог мандрівника. Всі права захищено.</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
